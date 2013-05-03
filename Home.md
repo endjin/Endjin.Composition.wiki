@@ -1,0 +1,1 @@
+Welcome to the Endjin.Core.Composition-V2 wiki!
