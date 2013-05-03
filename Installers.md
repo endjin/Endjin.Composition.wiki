@@ -2,7 +2,7 @@ The following base classes are included for installing services into the contain
 
 ## InstallerBase
 
-Installs all services in the assembly that inherit from the interface.
+Installs all services in the assembly that inherit from the specified interface.
 
 **Example:**
 
@@ -16,9 +16,7 @@ The installer will install all types in the assembly that inherit from IFoo.
 
 ## NamedTypeInstallerBase
 
-Installs services implementing a particular most-derived interface
-which provides a static property to determine the name against which they should be registered
-in the container.
+Installs services implementing a specified interface which provides a static property to determine the name against which they should be registered in the container.
 
 **Example:**
 
