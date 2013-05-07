@@ -72,6 +72,6 @@ The installer will install all services in the assembly where the service's name
 
 ### *Default Interface
 
-The default interface is the interface which follows the naming convention of 'I' + service name.
+The default interface is the interface which follows the naming convention of `I` + service name.
 
 For example, with the type `FooBar : IFooBar, IFoo` the default interface will be `IFooBar` 
