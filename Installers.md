@@ -31,7 +31,7 @@ public class FooInstaller : NamedTypeInstallerBase<IFoo, FooInstaller>
 
 The installer will look for types in the assembly that implement `IFoo`. For each of those types it looks for a static property `ContentType` (which should have return type of string) and register the instance in the container against the string returned by `ContentType`.
 
-## Namespace Installer
+## NamespaceInstaller
 
 Installs all services in the given partial namespace. The services are registered in the container against their default interface*. 
 
@@ -72,6 +72,6 @@ The installer will install all services in the assembly where the service's name
 
 ### *Default Interface
 
-The default interface is the interface which consists of the latter part of the service name.
+The default interface is the interface which follows the naming convention of 'I' + service name.
 
-For example, with the type `GreenCircle : ICircle, IGreenShape` the default interface will be `ICircle` 
+For example, with the type `FooBar : IFooBar, IFoo` the default interface will be `IFooBar` 
