@@ -36,16 +36,16 @@ public class SerializerFactoryInstaller : IInstaller
 
     private static void RegisterDefaultContent(SerializerFactory serializerFactory)
     {
-        serializerFactory.RegisterContentFor<FooSerializer>(Foo.ContentType);
-        serializerFactory.RegisterContentFor<BarSerializer>(Bar.ContentType);
-        serializerFactory.RegisterContentFor<FooBarSerializer>(Bar.ContentType);
+        serializerFactory.RegisterContentFor<FooSerializer>("Foo");
+        serializerFactory.RegisterContentFor<BarSerializer>("Bar");
+        serializerFactory.RegisterContentFor<FooBarSerializer>("Foo.Bar");
     }
 }
 ```
 
 In the example we are registering content for `FooSerializer`, `BarSerializer` and `FooBarSerializer` - all of which would inherit from an `ISerializer` interface.
 
-If `Foo.ContentType` was `"Foo"`, `Bar.ContentType` was `"Bar"`, and `FooBar.ContentType` was `"Foo.Bar"`:
+We can now use the `SerializerFactory.GetContentFor(string contentType)` method to resolve content:
 
 * `SerializerFactory.GetContentFor("Foo")` will return `FooSerializer`
 * `SerializerFactory.GetContentFor("Foo.Bar")` will return `FooBarSerializer`
