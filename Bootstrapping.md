@@ -8,4 +8,4 @@ For each of the supported frameworks, there is a bootstrapper provided for locat
 
 This will find all installers in your application and install the services specified into `ApplicationServiceLocator.Container`.
 
-For bootstrapping an ASP.NET MVC4/WebAPI project, see [Web Bootstrapping](https://github.com/endjin/Endjin.Core.Composition-V2/wiki/)
+For bootstrapping an ASP.NET MVC4/WebAPI project, include the Endjin.Core.Composition.Web package and the container will be automatically initialized on loading. The package also includes a controller installer which allows for you to use interfaces as constructor parameters on MVC and WebAPI controllers.
