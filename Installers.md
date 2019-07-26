@@ -1,4 +1,4 @@
-The following base classes are included for installing services into the container. All services are registered as transient by default but you can explicitly specify using the `[Transient]` and `[Singleton]` attributes on the type.
+The following base classes are included for installing services into the container. [Wiki local](https://github.com/endjin/Endjin.Composition.wiki.git)All services are registered as transient by default but you can explicitly specify using the `[Transient]` and `[Singleton]` attributes on the type.
 
 ## InstallerBase
 
